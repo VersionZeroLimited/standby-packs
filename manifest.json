@@ -38,11 +38,11 @@
       "name": "GOV.UK: Emergency Preparedness",
       "description": "UK government guidance on preparing for and dealing with floods, storms, power cuts and extreme weather.",
       "guideCount": 6,
-      "sizeKB": 38,
+      "sizeKB": 40,
       "version": 1,
       "url": "govuk-preparedness.json",
-      "sha256": "4a3071789da7068ce522afda5ece5893847986e56ef66f4488a50795a7743a1f",
-      "bytes": 40729
+      "sha256": "0cd32c6145f3899de1b327772a2eca4e813d3928465656cef6377f1f864eb4b6",
+      "bytes": 40877
     },
     {
       "id": "cdc-disaster-health",
