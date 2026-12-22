@@ -1,8 +1,8 @@
 {
   "id": "army-survival",
   "name": "Army Survival Manual",
-  "description": "Field-tested survival skills from the U.S. Army survival manual FM 3-05.70: water, fire, shelter, food, signaling and navigation.",
-  "version": 1,
+  "description": "Field skills from the U.S. Army survival manual FM 3-05.70: water, fire, shelter, food, plants, knots and cord, a pocket kit, signaling, navigation, medicine, river crossings, reading the sky, and how desert, jungle, cold, and the sea change the rules.",
+  "version": 3,
   "license": {
     "kind": "Public domain (U.S. government work)",
     "attribution": "Source: U.S. Army Field Manual FM 3-05.70, Survival. A work of the U.S. federal government — public domain.",
@@ -12,7 +12,7 @@
     {
       "id": "fm-water",
       "title": "Finding and purifying water",
-      "category": "Survival",
+      "category": "U.S. Army",
       "severity": "important",
       "summary": "How to locate water in any environment, build solar stills, and purify unsafe water before drinking.",
       "tags": [
@@ -25,7 +25,7 @@
     {
       "id": "fm-fire",
       "title": "Firecraft: building and lighting fires",
-      "category": "Survival",
+      "category": "U.S. Army",
       "severity": "important",
       "summary": "Site selection, tinder, kindling and fuel, four fire lays, and modern and primitive ignition methods.",
       "tags": [
@@ -38,7 +38,7 @@
     {
       "id": "fm-shelter",
       "title": "Survival shelters",
-      "category": "Survival",
+      "category": "U.S. Army",
       "severity": "important",
       "summary": "Choosing a safe site and building lean-tos, debris huts, swamp beds, snow and desert shelters with minimal gear.",
       "tags": [
@@ -51,7 +51,7 @@
     {
       "id": "fm-food",
       "title": "Food procurement: plants, animals and traps",
-      "category": "Survival",
+      "category": "U.S. Army",
       "severity": "reference",
       "summary": "Safe general guidance on insects, fish, game and simple traps, plus preparing and preserving wild food.",
       "tags": [
@@ -65,7 +65,7 @@
     {
       "id": "fm-signaling",
       "title": "Signaling techniques",
-      "category": "Survival",
+      "category": "U.S. Army",
       "severity": "reference",
       "summary": "Fires, smoke, mirrors, ground symbols and audio signals that get a rescuer's attention and carry a message.",
       "tags": [
@@ -78,7 +78,7 @@
     {
       "id": "fm-navigation",
       "title": "Direction finding and land travel",
-      "category": "Survival",
+      "category": "U.S. Army",
       "severity": "reference",
       "summary": "Finding north and south with shadows, a watch, the moon and stars, improvising a compass, and travel judgment.",
       "tags": [
@@ -91,7 +91,7 @@
     {
       "id": "fm-medicine",
       "title": "Survival medicine: self-aid fundamentals",
-      "category": "Survival",
+      "category": "U.S. Army",
       "severity": "reference",
       "summary": "Hygiene, dehydration, the ABCs of first aid, bleeding control, shock, wounds, bites and cold or heat injuries.",
       "tags": [
@@ -104,7 +104,7 @@
     {
       "id": "fm-hazards",
       "title": "Poisonous plants and dangerous animals",
-      "category": "Survival",
+      "category": "U.S. Army",
       "severity": "reference",
       "summary": "Identification-level guidance on toxic plants, snakes, spiders, and hazardous creatures on land and in the water.",
       "tags": [
@@ -114,6 +114,171 @@
         "survival"
       ],
       "body": "Successful use of plants in a survival situation depends on positive identification, and knowing poisonous plants is as important as knowing edible ones. The same holds for animals: the threat from animals is less than from other parts of the environment, but smaller creatures — venomous snakes, spiders, insects — present far more danger than large predators, because you meet them unawares.\n\n# How plants poison\n\n- **Contact** — touching the plant irritates skin (dermatitis).\n- **Ingestion** — eating any part of a poisonous plant.\n- **Absorption or inhalation** — toxin taken through skin or breathed in, including smoke from burning poisonous plants.\n\nToxicity varies with growing conditions, subspecies and the person exposed, so there is no single rule for spotting a poisonous plant. Dismiss the myths: animals eating a plant safely does not make it safe for you; boiling removes many poisons but not all; red coloration marks some poisonous plants but many safe ones too.\n\n> ⚠️ Avoid all mushrooms. Identification must be precise, some kill quickly, and some have no known antidote.\n\n## Plants that trap the unwary\n\n- Many poisonous plants mimic edible relatives: poison hemlock closely resembles wild carrot.\n- Some are safe only in season or stage: pokeweed leaves are edible only in early growth; only the ripe May apple fruit is edible; black cherry foliage turns toxic as it wilts; jack-in-the-pulpit corms are poisonous unless sliced thin and dried for months. Potato tubers and tomato fruit are safe, but the green parts of both plants are poisonous.\n- **Contact dermatitis** plants: poison ivy, poison oak, poison sumac, cowhage, the rengas tree and trumpet vine. Their irritant oil rides on skin, clothing and equipment, and acts faster when you are hot and sweating. If exposed, wash with soap and cold water at once; without water, wipe the skin repeatedly with dirt or sand — never over blisters.\n\n> ⚠️ Never burn a contact-poisonous plant: the smoke carries the irritant into lungs and eyes.\n\n- Plants that poison if **eaten** include castor bean, chinaberry, death camas, lantana, manchineel, oleander, pangi, physic nut, poison and water hemlocks, rosary pea and the strychnine tree. If you suspect ingestion, remove material from the mouth, induce vomiting in a conscious victim (warm saltwater or tickling the back of the throat), and dilute the poison with large quantities of water or milk. Keep a log of everything eaten.\n\n# Dangerous animals\n\n## On land\n\n- **Snakes**: there are no infallible field rules for identifying venomous snakes — leave all snakes alone. Walk carefully and watch where you step; step **onto** logs and rocks rather than over them; look closely when picking fruit or working near water; turn logs and rocks with a stick; wear proper footgear, especially at night; check bedding, clothing and shelter before use. Do not tease or corner a snake — mambas, cobras and bushmasters attack when cornered, and closed eyes tell you nothing about whether it sleeps. Snake-free regions: New Zealand, Ireland, Cuba, Haiti, Jamaica, Puerto Rico, Polynesia, Hawaii and the polar regions.\n- **Scorpions** haunt deserts, jungles and warm forests and are mostly nocturnal. Fatalities are rare but real for children, the elderly and the ill. Shake out boots, clothing and bedding every morning.\n- **Spiders**: learn the brown recluse or fiddleback (violin mark; ulcerating bite), the widow family (dark bodies, hourglass markings; neurotoxic), the Australian funnelweb (large, aggressive at night), and tarantulas (painful, infection-prone bites; a few venomous species).\n- **Bees, wasps and hornets**: most people recover in hours, but an allergic person can go into anaphylactic shock and die. Watch flowers and fruit where bees feed, beware meat-eating yellow jackets when cleaning fish or game; honeybees sting once and die, wasps and hornets repeatedly.\n- **Ticks** carry Lyme disease, Rocky Mountain spotted fever and encephalitis; inspect daily, since roughly 6 hours of attachment is generally needed to transmit disease. Use repellent and tuck trousers into boots — the same habit deters **leeches**, which infest swamps and tropical waters and can enter nose and throat through untreated drinking water.\n- **Bats**: treat every bat as a rabies risk and never handle one; the greater hazard is inhaling dust from dried bat guano in caves.\n- **Lizards**: the Gila monster of the American Southwest and Mexico and the Mexican beaded lizard are the two venomous lizards — dark beaded skin, docile unless molested.\n- **Large mammals**: avoid bears, lions and big grazing animals, move carefully through their ground, and never leave food around camp — it attracts predators.\n\n## In rivers, bays and seas\n\n- **Rivers**: electric eels (South America, up to 500 volts); piranhas, drawn to blood, most dangerous in shallow water in the dry season; snapping and soft-shelled turtles that amputate fingers; the male platypus of Australia, with poisonous hind-foot spurs.\n- **Bays and estuaries**: shuffle your feet along the bottom rather than stepping — **stingrays** lie buried in shallow sand and their tail spike inflicts vicious wounds. Sea urchins cause pain and infection; wear footgear.\n- **Do not handle** rabbitfish and tang or surgeonfish (venomous or scalpel-sharp fin spines), toadfish and weever fish (buried in sand, toxic dorsal spines), scorpion fish and the near-invisible stonefish (intensely painful stings).\n- **Do not eat** puffer or blowfish (blood, liver and gonads lethally toxic), triggerfish, and tropical barracuda or large reef snappers, which may carry ciguatera. Never eat polar bear or bearded seal liver, or hawksbill turtle flesh.\n- **Other sea hazards**: the blue-ringed octopus of Australia has a deadly bite — treat all tropical octopuses with caution; Portuguese men-of-war trail tentacles up to 12 meters (40 feet) that sting even from a washed-up, apparently dead animal; cone shells (ice-cream-cone shape) fire a venomous harpoon and must never be picked up, and the similar auger shells are nearly as dangerous.\n\n> ⚠️ This guide is for avoidance and recognition, not harvest. When any plant or animal cannot be identified with certainty, the rule is simple: leave it alone."
+    },
+    {
+      "id": "fm-mindset",
+      "title": "Keeping your head",
+      "category": "U.S. Army",
+      "severity": "important",
+      "summary": "The survival pattern from the manual, and what fear does to you if you let it run.",
+      "tags": [
+        "fear",
+        "panic",
+        "plan",
+        "stress",
+        "will"
+      ],
+      "body": "The manual opens on one word: SURVIVAL. Each letter is a check you can run when you are lost, hurt, or scared, before you do anything irreversible.\n\n# The pattern\n\n1. **Size up the situation.** What is around you, what is wrong with your body, and what you still have in your pockets. A plan that ignores an injury or an empty water bottle is not a plan.\n2. **Undue haste makes waste.** Use your eyes and ears before you move. Running uses water and gets you more lost.\n3. **Remember where you are.** Note the last place you knew, the direction you walked, and a landmark you can still see.\n4. **Vanquish fear and panic.** Fear is useful. Panic spends the hour you needed for shelter. Sit down, breathe, and do the next small thing.\n5. **Improvise.** Use what you have. A plastic bag is a water carrier. A bootlace is cord.\n6. **Value living.** The manual's point is blunt: the people who come through are the ones who decide to.\n7. **Act like the locals.** How people here dress, when they travel, and where they get water is information. Copy what works.\n8. **Learn the skills before you need them.** Reading this on a dry evening is the point. A first fire should not be the one that saves you.\n\n# What stress does\n\nInjury, thirst, cold, being alone, and not knowing how long this lasts all push on the same person. The ordinary reactions are fear, anger, hopelessness, and a flat tiredness that makes you sit still when you should be building shelter.\n\n> ⚠️ A decision made in the first panicked minutes — leaving your pack, drinking from a ditch, walking into the dark — is the one people regret. Stop. Drink if you have safe water. Then pick one task: shelter, water, or signal.\n\nThe rest of this pack is the work. This page is the reason to start it."
+    },
+    {
+      "id": "fm-kit",
+      "title": "A pocket survival kit",
+      "category": "U.S. Army",
+      "severity": "reference",
+      "summary": "What the manual says to carry on your body, in a pocket kit, and in the bag — and why the small one matters most.",
+      "tags": [
+        "kit",
+        "pocket",
+        "matches",
+        "compass",
+        "prepare"
+      ],
+      "body": "The manual's rule is to layer the kit. The items that keep you alive stay on your body. The next set lives in a pocket tin you can clip on. Bulky spares live in the bag, which you might have to drop.\n\nA plan you have not practised is a piece of paper. Light the fire kit in the rain once, before you need it. Open the water tablets and read the label while you are calm.\n\n# The case\n\nAny small box that is waterproof, tough, and easy to clip to a belt: a bandage tin, a soap dish, a first-aid case. If it stays at home in a drawer, it is not a kit.\n\n# What each layer is for\n\nCarry something for each of these. One item can do two jobs.\n\n- **Water.** A way to scoop or carry it (a small bottle, a clean plastic bag), and a way to purify it: tablets, or a note of the bleach dose from the water guide. Tablets have an expiry date. Check it.\n- **Fire.** A lighter, a ferrocerium rod, and waterproof matches with a striker. One of them will be wet when you need it. A short candle helps a damp fire catch.\n- **Shelter.** A few metres of strong cord, a large plastic sheet or space blanket, and a knife you already know how to hold.\n- **Food.** A snare wire, a few fish hooks and some line, and a dense food bar. This is a bridge to the food guide, not a pantry.\n- **Signal.** A whistle and a small mirror. Both weigh nothing and work when your voice does not. Bright cloth if you have room.\n- **The rest.** A button compass, needle and thread, any medicine you are already prescribed, and a spare pair of glasses if you need them to walk.\n\n> ⚠️ The Army's own kits list prescription antibiotics and antimalarial tablets. Those are issued to soldiers for a specific place. Do not assemble a personal pharmacy from names in a field manual. Carry what your doctor or pharmacist has already given you, and know the dose on the packet.\n\n# On your body, always\n\nKnife, fire, and a way to carry water. A map and compass, if you are going anywhere you do not already know. Everything else can live in the tin. If the bag is in the car and you are not, the tin is the kit you actually have."
+    },
+    {
+      "id": "fm-plants",
+      "title": "Testing a plant before you eat it",
+      "category": "U.S. Army",
+      "severity": "important",
+      "summary": "The manual's universal edibility test: one plant part, many hours, and a stop at the first bad sign.",
+      "tags": [
+        "plants",
+        "edible",
+        "leaves",
+        "roots",
+        "forage"
+      ],
+      "body": "Animals eating a plant does not make it safe for you. Boiling removes some poisons and leaves others. Red berries are not a rule. If you do not already know the plant, the manual's universal edibility test is the procedure — and it is slow on purpose.\n\nDo not eat mushrooms. Do not eat a plant with milky or strangely coloured sap. Skip anything that smells of almonds, or that you cannot identify and do not have time to test. One edible part does not make the rest of the plant edible.\n\n# Before you start\n\n1. Test one part at a time: leaves, stem, root, buds, or flowers. Split the plant into those parts and pick one.\n2. Smell it. A strong or acid smell is a reason to choose another plant. Smell alone does not prove a plant is safe.\n3. Do not eat for 8 hours before the test.\n4. During those 8 hours, hold a piece of the raw part against the inside of your elbow or wrist for 15 minutes. Burning, a rash, or itching means stop. That part is not food.\n5. During the whole test, take nothing by mouth except purified water and the plant part you are testing.\n\n# In the mouth\n\n6. Prepare a small piece the way you intend to eat it.\n7. Touch a pinch to the outside of your lip. Wait 3 minutes. Burning or itching means spit it out and stop.\n8. If the lip is calm, place the pinch on your tongue and hold it there for 15 minutes. Do not swallow.\n9. If there is still no burning, itching, numbing, or stinging, chew it and hold it in your mouth for 15 minutes. Do not swallow.\n10. Only then swallow that pinch.\n11. Wait 8 hours. Nausea, cramps, or pain means that part is not food. Drink water. Do not test another part until you feel well.\n12. If nothing happens, eat about a quarter cup prepared the same way, and wait another 8 hours.\n13. Only then is that one part, prepared that way, safe to eat. A different part, or the same part raw when you tested it cooked, is a new test.\n\n> ⚠️ This test takes the best part of a day. It is a last resort when you have no known food, not a way to graze a hedgerow. If you already have food, eat that.\n\nThe food guide in this pack covers animals, traps, and plants you can name. This page is only for the plant you cannot name."
+    },
+    {
+      "id": "fm-desert",
+      "title": "Desert survival",
+      "category": "U.S. Army",
+      "severity": "important",
+      "summary": "Water, shade, and clothing decide a desert day. Do not ration your water. Do not travel in the heat.",
+      "tags": [
+        "desert",
+        "heatstroke",
+        "shade",
+        "sandstorm",
+        "sun"
+      ],
+      "body": "In the desert the shortage is water, and the sun takes it out of you whether you walk or sit. The manual is blunt about an old mistake: training people to drink less caused heat casualties. Do not ration water. Drink it.\n\n# Water and work\n\nSweat is how you cool down. If you stop sweating in severe heat while you are still working, that is heat stroke, and it is an emergency.\n\n- Below 38 °C (100 °F), drink about half a litre every hour.\n- Above 38 °C, drink about a litre every hour.\n- Thirst lags behind need. The manual's figure is that drinking only when you feel thirsty covers about two-thirds of what you use.\n- Pale urine means you are keeping up. Dark urine means drink more.\n- If water is scarce, do not eat. Digesting food spends water you need for cooling.\n- Hard work in full sun at about 43 °C (109 °F) can demand about 19 litres (5 gallons) in a day. That number is why you stop working.\n\n# How to spend less\n\n1. Get in shade. Put something between you and the ground — the sand runs 16 to 22 °C hotter than the air.\n2. Travel at night or in the cool of the evening. Rest through the middle of the day.\n3. Keep your clothes on, sleeves down, head and neck covered. Clothing holds sweat against the skin so it can cool you, and it blocks the sun. Taking the shirt off feels better and costs you water.\n4. Breathe through your nose and keep your mouth shut. Talk less.\n5. What looks like 1 kilometre is often about 3. Emptiness shrinks distance. Do not walk toward a landmark you have not measured.\n\n# Heat illness\n\n- **Cramps** in the legs, arms, or belly after heavy sweat: stop, get in shade, drink water.\n- **Exhaustion:** headache, confusion, irritability, heavy sweating, weakness, dizziness, pale clammy skin. Into shade. Loosen clothes. Sprinkle water and fan. Small drinks every 3 minutes. Rest.\n- **Heat stroke:** no sweat, hot dry skin, fast pulse, nausea, confusion, then unconsciousness. This can kill. Shade, loosen clothes, pour water on them and fan — the water need not be drinkable. If they wake, small drinks every 3 minutes.\n\n> ⚠️ A person who goes quiet, wanders off, or says they are only tired may already be a heat casualty. Watch each other.\n\n# Other desert facts\n\nNights drop fast. A day at 55 °C can be followed by a night near 10 °C. Keep a layer for after dark.\n\nIn a sandstorm, cover your mouth and nose, protect your eyes, mark your direction, and wait it out. Do not walk in it.\n\nSalt marshes and mineral crusts hold water you cannot drink, and wetting clothes in it can rash the skin. Avoid them.\n\nShake out boots and clothes before you put them on. Snakes, scorpions, and spiders use the same shade you do. Look before you put a hand down. Do not walk barefoot.\n\nWadis and narrow canyons flood after rain you cannot see. Do not camp in them."
+    },
+    {
+      "id": "fm-tropics",
+      "title": "Jungle and tropical survival",
+      "category": "U.S. Army",
+      "severity": "important",
+      "summary": "Rain, insects, and slow travel. Stay dressed, sleep off the ground, and do not drink plant sap you have not checked.",
+      "tags": [
+        "jungle",
+        "tropical",
+        "rain",
+        "insects",
+        "leech"
+      ],
+      "body": "The jungle is not short of water or growth. It is short of dry ground, a clear view, and plants you can trust. The first hour is for stopping, not for marching.\n\n# First moves\n\n1. Treat wounds before they meet mud and insects. Cover them.\n2. Get out of the rain. A wet body in warm air still chills overnight, and wet skin breaks down.\n3. Start a fire if you can, under cover. Smoke helps with insects. The fire guide covers the lays.\n4. Find water using the water guide: rain, green bamboo, or a vine you have checked. Do not drink sap that is milky, sticky, or bitter.\n5. Do not walk until you know which way is out. Travel in thick forest without a direction is how a short walk becomes a night out.\n\n# Staying able to move\n\n- Keep your clothes on. They are your protection from sun, thorns, mosquitoes, and leeches. Rolling sleeves up feels cooler and costs you skin.\n- Sleep off the ground. A platform of branches, a hammock, or at least a thick mat of dry vegetation keeps you off damp soil and whatever crawls.\n- Dry your feet, groin, and armpits whenever you stop. Constant damp is what turns skin into sores. Spare dry socks are worth more than a second shirt.\n- Check your body for ticks and leeches when you halt. Do not yank a leech off. Salt, or waiting until it lets go, leaves less of it in the skin than pulling.\n\n# Moving\n\nA kilometre can take hours. Streams are the open path and also the slow one: banks tangle, and animals use the water. Ridges are often faster and drier if you can stay on them without losing the way.\n\n> ⚠️ Food looks abundant and a lot of it is not edible. Fruit you do not know, and any plant you do not know, goes through the plant test in this pack. Do not assume a bright fruit is safe because it is common.\n\nThe hazards guide covers snakes, insects, and plants that poison by touch. Read it before you sleep on the ground anyway."
+    },
+    {
+      "id": "fm-cold",
+      "title": "Cold-weather survival",
+      "category": "U.S. Army",
+      "severity": "important",
+      "summary": "Wind, wet clothes, and a shelter with no air vent. The manual's COLDER rules, frostbite, and snow shelters.",
+      "tags": [
+        "frostbite",
+        "windchill",
+        "snow",
+        "arctic",
+        "layers"
+      ],
+      "body": "Cold removes judgement before it removes strength. The manual's line is that people with good kit have died because they stopped caring, and people with poor kit have lasted because they kept doing the next small thing.\n\nA person who is already confused, stumbling, or violently shaky needs the bundled hypothermia guide. This page is how the field manual says to stay out of that state, and what to do about frostbite and shelter. It is not a second set of hospital treatments.\n\n# COLDER\n\n- **Clean.** Dirt and grease crush the air pockets that insulate. Filthy clothes are colder clothes.\n- **Overheating.** Sweat wets the layers, then you freeze when you stop. Open the jacket, drop a layer, or uncover your head before you are soaked.\n- **Loose layers.** Tight boots and tight cuffs cut blood off and invite frostbite. Several thin layers beat one thick layer, and you can remove one.\n- **Dry.** Brush snow off before you enter a warm shelter. Dry damp socks against your torso, not by ignoring them. Wet down in a sleeping bag stops working.\n- **Examine** clothes for holes.\n- **Repair** a tear while it is still small.\n\nYou can lose 40 to 45 percent of your body heat from an uncovered head, and more from the neck, wrists, and ankles. Wear a hat.\n\n# Frostbite and wet feet\n\nLoss of feeling in fingers, toes, nose, or ears is frostbite until proved otherwise. A short loss of feeling may be shallow. A longer one, or skin that is hard and will not move, is deep.\n\n- Cover the face with a mitten. Wiggle toes and fingers inside boots and gloves. Warm a pale nose with a hand.\n- Do not rub frozen skin. Do not thaw a deep frostbite if it is likely to freeze again before you reach care. Thawing and refreezing does more harm than a non-medic can repair.\n- Trench foot and immersion foot come from hours in damp cold, even above freezing: tingling, then numb, white, soggy skin, then pain and colour change. The prevention is dry socks. Carry a spare pair in something waterproof, and dry the wet pair on your chest.\n\n> ⚠️ Do not eat snow. Melt it first. Eating it drops your temperature and spends more water than it gives. The water guide says the same.\n\n# Shelter and fire\n\nA shelter only needs to hold you. A big one steals heat. Never sleep on bare ground: boughs, grass, or a mat underneath matters as much as the roof.\n\nA snow cave wants a drift deep enough to dig, an arched roof, a sleeping shelf higher than the door, walls about 30 centimetres thick, and a ventilation hole. You will get wet building it. That is a reason to have dry clothes to change into, not a reason to skip the hole.\n\n> ⚠️ Do not burn a stove or an open flame in a shelter with no fresh air. Carbon monoxide has no smell. Headache, nausea, and drowsiness are late. The bundled carbon monoxide guide is the one to follow if a flame has been burning in a closed space. A metal vehicle body makes a poor shelter: it conducts away the heat you produce.\n\nWind multiplies cold. A still −10 °C with a 28 km/h wind behaves like about −23 °C on bare skin. Moving fast — skiing, running — makes its own wind.\n\nSun off snow burns skin and eyes even in a freeze. Slits cut in bark or cardboard are improvised glasses. Soot under the eyes cuts glare."
+    },
+    {
+      "id": "fm-sea",
+      "title": "Sea and shore survival",
+      "category": "U.S. Army",
+      "severity": "important",
+      "summary": "Stay with the boat or raft. Do not drink seawater. Catch rain, stay shaded, and land only when you can see a way in.",
+      "tags": [
+        "sea",
+        "raft",
+        "shore",
+        "salt",
+        "drown"
+      ],
+      "body": "A raft or a boat is seen. A head in the water is not. Stay with the craft unless it is sinking under you or the shore is close enough to reach.\n\n# On the water\n\n1. Get out of the wind and sun. Shade is a water-saving measure: sunburn and heat make you thirstier.\n2. Cover skin. Reflecting water burns faster than a beach.\n3. Catch rain the moment it starts. Have a container, a sheet, or a clean cloth ready before the cloud arrives. Drink rainwater. Do not wait.\n4. Do not drink seawater. Do not drink urine. Both take more water out of you than they put in. The water guide gives the same warning and the reason: seawater is about 4 percent salt.\n5. Seasickness wastes water. Lie low, watch the horizon, and wait before eating. Vomiting is lost fluid you may not replace.\n6. Ration sweat the way the desert guide says: move less in the heat, keep covered, breathe through your nose.\n\n> ⚠️ Swim for land only when you can see it, you can see a place to land, and the surf is something you can actually swim. A long swim you abandon halfway leaves you with neither the raft nor the beach.\n\n# Coming ashore\n\nDo not turn your back on breaking waves. If you are swept, the rapids position in the river-crossing guide applies: on your back, feet downstream, feet up, until you can steer.\n\nCliffs, rocky points, and a river mouth with a current running out to sea are poor landings. A sloping beach is the one you want. If you cannot land, stay out and wait for a better stretch rather than being held against rock.\n\nOnce ashore, water and shelter come before exploring. Salt in clothes and on skin keeps pulling moisture. Rinse with fresh water when you have some to spare, and get dry.\n\nShoreline animals and shellfish you do not know are not a meal. The plant test does not apply to them. If you cannot name it, do not eat it."
+    },
+    {
+      "id": "fm-crossings",
+      "title": "Crossing rivers and bogs",
+      "category": "U.S. Army",
+      "severity": "important",
+      "summary": "Where to ford, how to use a pole, what to do in rapids, and why you lie down in quicksand.",
+      "tags": [
+        "river",
+        "ford",
+        "rapids",
+        "quicksand",
+        "bog"
+      ],
+      "body": "Look before you enter. From high ground or a tree, find the crossing. If you can go around, go around. A wet map is a better outcome than a person in a strainer.\n\n# Where to cross\n\nPrefer a place where the river splits into two or three narrow channels. Prefer a shallow bank or a sandbar, and start upstream of it so the current carries you onto it if you slip. Cross at about 45 degrees, heading downstream, so you are not fighting the whole current.\n\nAvoid:\n\n- A line of rocks across the flow. That is often a rapid or a drop.\n- Anywhere just above a waterfall, a gorge, or a deep fast channel.\n- The mouth of a river, where tides and a wide current meet.\n- Eddies below a boulder. They can pull you under.\n\nDeep slow water is often safer than shallow fast water. You can dry clothes later. You cannot uncatch a foot in a rock.\n\n> ⚠️ Do not swim or wade a river that is very cold. Wade only if your feet get wet and you can dry them hard as soon as you are out. Otherwise build a float for your kit and find another place, or wait.\n\n# Fording with a pole\n\n1. Take off trousers and shirt so the current has less to pull. Keep boots on. They protect your feet and grip better than bare skin.\n2. Tie clothes to the top of the pack, so if you let go you lose one bundle, not six items.\n3. Wear the pack high and loose enough to ditch in one motion. A pack you cannot drop will hold you under.\n4. Use a pole about 8 centimetres thick and 2.1 to 2.4 metres long. Plant it upstream of you, lean on it, and step below it. Move the pole a little downstream, still upstream of your body, then step again. The current pins the pole against your shoulder.\n5. With other people, the heaviest person stands on the downstream end of one pole and the lightest upstream. The upstream person breaks the current.\n\n# If you are swept\n\nIn fast shallow rapids, lie on your back, feet downstream and up, hands finning at your hips. Feet down means a foot trap.\n\nIn deep rapids, lie on your stomach, head downstream, and angle toward the bank when you can. Watch for eddies and for two currents meeting. Both can spin you under.\n\n# Floats\n\nThese carry kit, or help you float. They do not carry a person sitting on top.\n\n- Trousers: knot each leg, close the fly, wet the cloth, swing them overhead to trap air, and hold the waist closed underwater. Refill as the air leaks.\n- A log you have tested. Some wood, including some palms, sinks even when dead.\n- A bundle of cattails at least 25 centimetres across, tested before you commit.\n\n# Bogs and quicksand\n\nDo not try to walk upright across a bog, muskeg, or quicksand. Lifting a foot while standing drives you deeper. Go around if you can. If you cannot, lie face down, spread your arms and legs, and pull yourself across slowly. A stone that sinks is a quicksand test. Vegetation in a swamp usually marks firmer ground than open mud.\n\nMangrove on a tropical shore is a crawl at low tide, along a creek if you can find one. Watch for crocodiles in the channels. If you see one, get onto the roots and out of the water."
+    },
+    {
+      "id": "fm-knots",
+      "title": "Ropes and knots",
+      "category": "U.S. Army",
+      "severity": "reference",
+      "summary": "The knots the manual expects you to tie: a square knot, a clove hitch, a sheet bend, a bowline, a figure-8, and a lashing that starts and ends with a hitch.",
+      "tags": [
+        "rope",
+        "knot",
+        "lashing",
+        "bowline",
+        "hitch"
+      ],
+      "body": "A shelter, a raft, and a line across a stream all fail at the knot. Tie these in daylight until your hands know them. A knot you invent in the dark is the one that slips.\n\nThe running end is the end in your hand. The standing end is the rest of the rope. A bight is a bend where the rope does not cross itself. A loop is where it does cross. Dress a knot by lining the parts up and pulling them snug so they bite on each other. A loose knot can capsize into a slipknot. The manual's figure is that skipping this can cut the knot's strength by another half. Leave a tail of about 10 centimetres (4 inches). Longer wastes rope and snags.\n\nWhip a rope before you cut it: wrap small cord or tape tightly on both sides of the cut so the lay does not unwind.\n\n# The knots\n\n- **Overhand.** Make a loop and pass the running end through it. This is the finisher on other knots. The manual says a half-hitch used to do that job and came undone when the load left, so use an overhand instead. An overhand on its own drops the strength of a straight rope by about 55 percent. It is a stopper and a backup, not a way to join two ropes.\n- **Square knot.** Joins two ropes of the same thickness. Right over left, then left over right — the second crossing is the reverse of the first. Dressed, you see two loops sitting side by side. Two crossings the same way is a granny, and it slips. Finish each tail with an overhand. It is easy to check and, after a load, easier to untie than a jam knot.\n- **Round turn and two half-hitches.** The anchor the manual uses when the load would jam a fancier knot. Take the rope around the tree or post until it comes back out the same way it arrived (a full round turn). Then pass the running end around the standing part and back through itself, twice. Snug each hitch.\n- **Clove hitch.** Holds a rope to a post, and starts and ends every lashing. Cross the rope over itself around the post, go around again, and tuck the end under the second turn. Or form two loops the same way, set the second in front of the first, and drop them over the post. It slips when the pull comes off. If the load will slack, add another turn around the post and tuck it under the middle of the hitch.\n- **Double sheet bend.** Joins ropes of different thickness, and wet rope. Make a bight in the thicker rope. Bring the thinner rope up through that bight, around the back of both legs, and tuck it under itself. Take it around a second time and tuck it under itself again. When one rope meets several, the bight is the several.\n- **Bowline.** A fixed loop that should not cinch down. Form a small loop in the standing part with the working end on top. Come up through that loop, around behind the standing part, and back down through the loop. Dress it so the tail sits inside the loop, and finish the tail with an overhand.\n- **Figure-8.** Stronger than a bowline, and the one the manual prefers when the load is a person, because the bowline weakens rope more. Make a loop, take the end around the standing part, and back down through the first loop — the rope draws an 8. For a loop around something, tie that 8 loose, well up the rope, pass the end around the anchor, and follow the 8 backwards until the end exits beside the standing part. The two strands lie parallel. It is easy to see when it is wrong. Wet and loaded, it is harder to untie than a bowline.\n\n> ⚠️ These are camp knots: shelters, bundles, lashings, a line to a tree. A person on a rope needs a rope you trust and practice you already have. Do not climb on a bowline, a figure-8, or a prusik you tied for the first time that day.\n\n# Two you should not trust casually\n\n- **Sheepshank.** Shortens a rope or takes the load off a damaged spot. Fold the rope into three strands, and hitch the standing part around each bight. It holds only while the load stays on. The manual calls it temporary unless you seize both eyes to the standing part. If the pull comes off, it spills.\n- **Prusik.** A short cord around a thicker rope. Pass a loop of the short cord around the rope and back through itself, two or three turns, so the wraps sit next to each other. Slack, it slides. Loaded, it grips. Tied with an end rather than a closed loop, finish it with a bowline. Use it to hang a bag or to take the slack out of a shelter line.\n\n# Lashings\n\nA lashing is wraps plus fraps. Wraps bind the poles. Fraps are turns pulled across the wraps, in the gap between the poles, to cinch them. Start with a clove hitch. End with a clove hitch.\n\n- **Square lashing** joins two poles that cross. Clove-hitch the upright just under the cross-pole. Wrap over the cross-pole and around the upright, three turns or more, pulling each one tight. Frap between the poles. Clove-hitch to finish.\n- **Shears** are two poles lashed near one end so they can open into an A.\n- **Tripod lashing.** Lay three poles side by side. Clove-hitch an outer pole, wrap around all three, frap in the two gaps, and clove-hitch. Spread the feet into a tripod.\n\nIf the cord is one you made from bark, test it before it is the only thing holding the shelter. The cord guide is the test."
+    },
+    {
+      "id": "fm-cordage",
+      "title": "Making cord and a cook pot",
+      "category": "U.S. Army",
+      "severity": "reference",
+      "summary": "How to test a plant fiber, twist it into cord, turn a hide into lashing, roll a bundle you can carry, and cook in wood or bamboo.",
+      "tags": [
+        "cord",
+        "fiber",
+        "bark",
+        "lashing",
+        "pot"
+      ],
+      "body": "Make only what you will use. The manual's question is whether the thing is necessary or merely nice, because the work of making it spends the energy you needed for shelter.\n\nA knife is the tool this chapter assumes. Keep the one you have sharp. A walking staff about your own height, or at least eyebrow height, and no thicker than you can still swing when you are tired, saves your face in brush and gives you a third leg on a slope.\n\n# Is this fiber cord?\n\nPull a length. Twist it between your fingers and roll the fibers together. If it has not snapped, tie an overhand and tighten it gently. If the knot holds, the material will do.\n\nInner bark that the manual names for cord: linden, elm, hickory, white oak, mulberry, chestnut, red cedar, and white cedar. Shred it into long fibers. A cotton belt, unpicked, becomes thread, sewing, and light lashing. Coconut husk fibers make rope, and dry they are tinder.\n\n# Twisting a line\n\n1. Take a bundle of fibers and twist the middle until it kinks and wants to fold back on itself.\n2. Pinch the kink. Twist each leg in the same direction, and let the two legs wrap around each other the other way. That opposite wrap is what keeps the cord from unwinding.\n3. Before a leg runs out, lay new fibers alongside it with a long overlap, and keep twisting. Stagger the joins so both legs are not thin in the same place.\n4. For a stronger line, braid three of these cords together.\n\n# Sinew and rawhide\n\nThe best small lashing the manual names is sinew. Take the tendons of a large animal, dry them completely, smash them until they separate into fibers, moisten the fibers, and twist them into a strand. Braid strands if you need more strength. Moist sinew is sticky and hardens as it dries, so a small lashing often needs no knot.\n\nRawhide is for heavier lashing. Scrape the fat and meat off the skin and dry it flat, with no folds that trap damp. Hair can stay. Cut a strip about 6 millimetres (a quarter inch) wide in one continuous spiral from the centre of the hide out to the edge. Soak it 2 to 4 hours, until soft. Bind with it wet, stretching it as you go. It tightens as it dries.\n\n> ⚠️ Skip the skin of an animal that looks diseased. Wash a hide, or at least shake it hard. Ticks, lice, and fleas live in fur. If you wear a hide, fur goes inside.\n\n# A bundle you can carry\n\nHorseshoe: lay a poncho, blanket, or hide flat. Put the load along one edge and pad anything hard. Roll toward the other edge, tie both ends, and add ties along the roll. A line between the ends lets it sit over one shoulder.\n\nA framed carrier wants four poles lashed into a rectangle the size of the load, a sheet or net across the frame, and shoulder lines. Make the cord first if you have none.\n\nCattail fluff and milkweed down, stuffed between two layers of cloth, insulate the way down does. The clothing has to stay dry or the air pockets collapse. The winter page in this pack is the rest of that rule.\n\n# A pot without a pot\n\n- Hollow a piece of wood, or use bark or a broad leaf, and drop in rocks you have heated in the coals. Swap the rocks as they cool. Keep a bark or leaf container wet above the water, or keep the flame low, or the part above the water burns.\n- Bamboo: use a section cut so the piece includes a joint at the bottom and is open at the top. A sealed section, joint at both ends, bursts when heated.\n- Carve a spoon or a fork from oak, birch, or another hardwood that does not weep sap or resin. Resinous wood taints the food.\n- A turtle's upper shell can be a pot after you have cooked it clean in water.\n\n> ⚠️ Do not heat rocks that hold pockets of air or water. Limestone and sandstone can burst in the fire. The same warning is in the fire guide.\n\nFlush an animal's stomach thoroughly, tie the bottom, and you have a water carrier. Treat anything you put in it before you drink. The water guide has the method."
+    },
+    {
+      "id": "fm-sky",
+      "title": "Clouds and coming weather",
+      "category": "U.S. Army",
+      "severity": "reference",
+      "summary": "What high streaks, heaped clouds, and a low grey sheet usually mean, and the signs that rain is close.",
+      "tags": [
+        "cloud",
+        "storm",
+        "rain",
+        "thunder",
+        "wind"
+      ],
+      "body": "With no forecast you still have the sky. These are the signs in the manual's cloud appendix and its weather-signs section. They say what is likely, not what is certain. If the sign says bad weather, sort shelter and dry clothes before you are sure.\n\nDrop a few bits of grass, or watch the treetops, to see where the wind is coming from. A wind that shifts quickly means unsettled air and a change on the way.\n\n# The clouds\n\n- **Cirrus.** Very high, thin streaks or curls, usually 6 kilometres (4 miles) or more up. Usually fair. If they multiply and the wind strengthens and holds from the north, the manual says a blizzard can follow. Get the shelter finished.\n- **Cumulus.** Lower, white, heaped, flat bottoms, often around the middle of a sunny day. Often fair. If they keep building into a mountain of cloud, they can turn into storm cloud.\n- **Cumulonimbus.** A cumulus that has grown into an anvil. If that anvil is moving toward you, expect a thunderstorm. Get off a ridge and away from a lone tree before it arrives.\n- **Stratus.** A low, even grey sheet. Generally rain.\n- **Nimbus.** A uniform grey rain cloud across the whole sky.\n- **Cirrocumulus.** Small, white, rounded clouds, high up. The manual reads these as fair.\n- **Cirrostratus.** A high, fairly even sheet, darker than cirrus. The manual calls this fair weather. If that sheet thickens and lowers through the day, treat it as a change and get under cover anyway.\n- **Scud.** Loose, ragged cloud driven along by the wind. Continuing bad weather.\n\n# Signs closer to the ground\n\nA thin column of smoke from a camp fire, rising straight, means settled air. Smoke that flattens and spreads means unsettled air.\n\nBirds and insects fly lower than usual when the air is heavy with moisture. That flight means rain is likely. Most insects get busier before a storm. Bees get busier before fair weather.\n\nSlow wind or no wind, with heavy humid air, often marks a low-pressure front: bad weather that can sit for several days. Plant and earth scents come up stronger, and sounds are sharper and carry farther, than on a high-pressure day.\n\n> ⚠️ A thunderstorm on open ground is the one to take seriously early. The anvil is the warning, not the first drop."
     }
   ]
 }

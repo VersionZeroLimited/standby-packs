@@ -1,6 +1,6 @@
 # Emergency — Privacy Policy
 
-Effective date: 5 November 2026
+Effective date: 9 November 2026
 
 Emergency is an offline survival guide app made by Version Zero Limited ("we", "us"). This page explains what the app does with your information. It is written to be read — the whole point of this app is that your information stays yours.
 
@@ -15,18 +15,28 @@ Emergency keeps a small amount of state in your device's local storage, includin
 - which items you have ticked on your 72-hour bag checklist
 - when you last reviewed your bag, which is used to schedule your six-month reminder
 - which content packs you have downloaded
+- which on-device model you have chosen, and the model file if you downloaded one
+- which Wikipedia file you have downloaded, if you chose one
 
 This information never leaves your device. It is not synced to a cloud service, not uploaded anywhere, and not visible to us. If you delete the app, it is deleted along with it.
 
 ## 3. How the Ask (AI) feature works
 
-The Ask tab is powered by Apple Intelligence — the foundation models Apple builds into iOS. The model runs entirely on your device: your question, the guide content it reads, and the answer it gives you are all processed on the phone. No question ever leaves the device, there is no server-side AI, and we never see what you ask or what the app answers. (Ask requires a device that supports Apple Intelligence; the rest of the app works the same everywhere.)
+The Ask tab answers from the guides on this phone. It can use Apple Intelligence, the model Apple builds into iOS, or a stronger model you download yourself (Qwen 2.5 1.5B or LFM2 1.2B). Either way the model runs on your device. Your question, the guide text it reads, and the answer stay on the phone. There is no server-side AI, and we never see what you ask or what the app answers.
+
+If this iPhone has no model, or you choose Guides only, Ask shows the closest guides and does not generate an answer. The rest of the app works the same everywhere.
 
 ## 4. Network use
 
-Emergency is fully offline. The guides, search, the bag checklist and Ask all work with no connection at all.
+Emergency works with no connection. The guides, search, the bag checklist, and Ask — once a model is already on the phone — need no signal.
 
-The only network request the app ever makes is a content-pack download that you start yourself. Packs come from our public repository at https://github.com/VersionZeroLimited/standby-packs and are served by GitHub's CDN. When you download a pack, your request goes to GitHub, so GitHub's own privacy policy (https://privacy.github.com) applies to that request — just as it would if you opened the repository in your web browser. We receive nothing from it: no logs, no analytics, no identifiers. (Downloading the app itself from the App Store is handled by Apple under Apple's own policies.)
+The app makes a network request only when you start one, and only to fetch a file you asked for:
+
+- A content pack, from our public repository at https://github.com/VersionZeroLimited/standby-packs, served by GitHub's CDN.
+- An on-device model, from Hugging Face at https://huggingface.co. That request downloads the model files. Your question is not part of it.
+- A Wikipedia file, from Kiwix at https://download.kiwix.org. That request downloads the file you tapped (medicine, popular articles, or every article). What you then read stays on the phone.
+
+Those requests go to GitHub, Hugging Face, or Kiwix, so their own privacy policies apply to them, just as they would if you opened the page in a browser (https://privacy.github.com, https://huggingface.co/privacy, https://kiwix.org/en/privacy-policy/). We receive nothing from them: no logs, no analytics, no identifiers. The app sends no account, no device id, and no question. (Downloading the app itself from the App Store is handled by Apple under Apple's own policies.)
 
 ## 5. Local notifications
 

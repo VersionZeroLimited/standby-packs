@@ -7,7 +7,9 @@
       "guideCount": 2,
       "sizeKB": 6,
       "version": 1,
-      "url": "ready-gov-plan-kit.json"
+      "url": "ready-gov-plan-kit.json",
+      "sha256": "d65b46846e24b9ff2db75a81d59b055a45554e73e18a45f48de434c742f44fbf",
+      "bytes": 6139
     },
     {
       "id": "ready-gov-disasters",
@@ -16,16 +18,20 @@
       "guideCount": 6,
       "sizeKB": 29,
       "version": 1,
-      "url": "ready-gov-disasters.json"
+      "url": "ready-gov-disasters.json",
+      "sha256": "d19d2e9e6f06038fadbca46049e3a57c8110cc2f3d7c97120b01e6ff760b2d91",
+      "bytes": 28710
     },
     {
       "id": "army-survival",
       "name": "Army Survival Manual",
-      "description": "Field-tested survival skills from the U.S. Army survival manual FM 3-05.70: water, fire, shelter, food, signaling and navigation.",
-      "guideCount": 8,
-      "sizeKB": 47,
-      "version": 1,
-      "url": "army-survival.json"
+      "description": "Field skills from the U.S. Army survival manual FM 3-05.70: water, fire, shelter, food, plants, knots and cord, a pocket kit, signaling, navigation, medicine, river crossings, reading the sky, and how desert, jungle, cold, and the sea change the rules.",
+      "guideCount": 19,
+      "sizeKB": 82,
+      "version": 3,
+      "url": "army-survival.json",
+      "sha256": "3466c7b66f83b6ec29e2d5a0cef739ef68005b96da100bc61966f3d90c09e35b",
+      "bytes": 82951
     },
     {
       "id": "govuk-preparedness",
@@ -34,7 +40,9 @@
       "guideCount": 6,
       "sizeKB": 38,
       "version": 1,
-      "url": "govuk-preparedness.json"
+      "url": "govuk-preparedness.json",
+      "sha256": "4a3071789da7068ce522afda5ece5893847986e56ef66f4488a50795a7743a1f",
+      "bytes": 40729
     },
     {
       "id": "cdc-disaster-health",
@@ -43,7 +51,9 @@
       "guideCount": 6,
       "sizeKB": 44,
       "version": 1,
-      "url": "cdc-disaster-health.json"
+      "url": "cdc-disaster-health.json",
+      "sha256": "60620f30a56712b594419d9bd5aec2bfb1fb29d20186003a450c138b48e97425",
+      "bytes": 44372
     },
     {
       "id": "outdoors",
@@ -52,7 +62,75 @@
       "guideCount": 9,
       "sizeKB": 27,
       "version": 1,
-      "url": "outdoors.json"
+      "url": "outdoors.json",
+      "sha256": "ac3de664692f8c0a99a6e9a1d65ba337c3f1aba803cc3730fbf438fc7f9b0bd9",
+      "bytes": 26842
+    },
+    {
+      "id": "lastbook-first-aid-health",
+      "name": "Lastbook: First aid & health",
+      "description": "Injuries, illness and staying healthy without a doctor: the pages the Lastbook project picked from Red Cross, Hesperian, CERT, MSF and other manuals, one guide per situation.",
+      "guideCount": 30,
+      "sizeKB": 191,
+      "version": 1,
+      "url": "lastbook-first-aid-health.json",
+      "sha256": "a26a7ee9d567720784dc17c2cd18ef370198cb9cb9a99e50151aba0fd2371c28",
+      "bytes": 195014
+    },
+    {
+      "id": "lastbook-water-sanitation",
+      "name": "Lastbook: Water & sanitation",
+      "description": "Making water safe, finding and storing it, and emergency toilets and hygiene: the pages the Lastbook project picked from FEMA, WHO, Hesperian and other sources.",
+      "guideCount": 17,
+      "sizeKB": 133,
+      "version": 1,
+      "url": "lastbook-water-sanitation.json",
+      "sha256": "b4255ee5ff75dbe2daf28b77b7ebccffa9032681c58dc6748ce3bed0a6ffab1e",
+      "bytes": 135837
+    },
+    {
+      "id": "lastbook-food-preserving",
+      "name": "Lastbook: Food & preserving",
+      "description": "Food safety when the power is out, cooking without it, and canning, drying and storing food: the pages the Lastbook project picked from USDA, NCHFP and extension sources.",
+      "guideCount": 17,
+      "sizeKB": 196,
+      "version": 1,
+      "url": "lastbook-food-preserving.json",
+      "sha256": "083b35c45784c7137903ab5a1b35fc973a0585c9b9f4f4d70e7a6fe6ca7556d3",
+      "bytes": 199688
+    },
+    {
+      "id": "lastbook-power-shelter-disasters",
+      "name": "Lastbook: Power, shelter & disasters",
+      "description": "Outages, generators, staying warm or cool, sheltering, and what to do in earthquakes, floods, fires and storms, plus a learning route for small electrical systems.",
+      "guideCount": 31,
+      "sizeKB": 256,
+      "version": 1,
+      "url": "lastbook-power-shelter-disasters.json",
+      "sha256": "e1dec42802e6c11ce1c421ab741305ac6ac84e9d057b6eb2b25b522655842162",
+      "bytes": 261682
+    },
+    {
+      "id": "lastbook-repair-growing-land",
+      "name": "Lastbook: Repair, growing & land",
+      "description": "Fixing things, growing food, and working the land: the pages the Lastbook project picked from extension services, appropriate-technology manuals and field guides.",
+      "guideCount": 40,
+      "sizeKB": 258,
+      "version": 1,
+      "url": "lastbook-repair-growing-land.json",
+      "sha256": "176a1daf6ab2b6554a651c07aa18947a2e40e2842e82c3b1fbfcbc368f9cfd0f",
+      "bytes": 263194
+    },
+    {
+      "id": "lastbook-comms-navigation",
+      "name": "Lastbook: Comms & navigation",
+      "description": "Staying in touch when networks are down (radio, GMRS, amateur radio) and finding your way with map and compass.",
+      "guideCount": 7,
+      "sizeKB": 67,
+      "version": 1,
+      "url": "lastbook-comms-navigation.json",
+      "sha256": "583b4783e6f838d29d86ebd505317bdb9807cadb634993d776eca08aa54e25e7",
+      "bytes": 68497
     }
   ]
 }
